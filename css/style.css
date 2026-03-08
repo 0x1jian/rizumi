@@ -1,0 +1,323 @@
+@import url('https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+* {
+    scroll-behavior: smooth;
+    box-sizing: border-box;
+    overflow: auto;
+}
+
+*:focus {
+    outline: none;
+}
+
+body {
+    margin: 0;
+    background-color: whitesmoke;
+}
+
+/* NAV-BAR */
+
+nav {
+    position: fixed;
+    display: grid;
+    width: 100%;
+    grid-template-columns: 1fr 2fr 1fr;
+    padding: 5px;
+    background-color: rgb(110, 110, 150, 0.75);
+    margin: 0;
+    box-shadow: rgb(100,100,150) 0 1px 0;
+    backdrop-filter: blur(3px);
+    transition: 0.7s;
+}
+
+nav:hover {
+    background-color: rgb(110, 110, 150, 0.95);
+}
+
+
+.logo {
+    display: flex;
+    grid-column: 1;
+    flex-direction: row;
+    align-items: center;
+    justify-content: left;
+    padding: 0 20px;
+}
+
+.logo a {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: left;
+    text-decoration: none;
+}
+
+.logo a h1 {
+    font-family: 'Mochiy Pop One';
+    font-size: 20px;
+}
+
+.logo a img {
+    width: 50px;
+}   
+
+#logo-name {
+    color:whitesmoke;
+}
+
+.navbar {
+    display: flex;
+    grid-column: 2;
+    list-style-type: none;
+    align-self: center;
+    justify-content: center;
+}
+
+.navbar ul {
+    display: flex;
+    align-self: center;
+    gap: 20px;
+}
+
+.navbar li a {
+    text-decoration: none;
+    color: whitesmoke;
+    font-size: 15px;
+    font-family: 'Lato';
+    transition: 0.3s;
+}
+
+.navbar li a:hover {
+    color: rgba(245, 245, 245, 0.75);
+}
+
+.profile {
+    display: flex;
+    grid-column: 3;
+    align-items: center;
+    flex-direction: row;
+    justify-content: right;
+    padding: 0 20px;
+}
+
+.profile a {
+    display: flex;
+    flex-direction: row;
+    text-decoration: none;
+    color: whitesmoke;
+    font-size: 15px;
+    font-family: 'Lato';
+    gap: 10px;
+}
+
+/* MAIN-CONTAINER */
+
+.main-container {
+    display: grid;
+}
+
+#header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 100px;
+}
+
+#header h1 {
+    font-size: 100px;
+    font-family: 'Mochiy Pop One';
+    color: rgb(45, 45, 100);
+    margin: 0;
+}
+
+#header h2 {
+    margin: 0;
+    font-family: 'Mochiy Pop One';
+}
+
+#header p {
+    margin: 0;
+    padding-bottom: 20px;
+    font-family: 'Lato';
+}
+
+#search a {
+    text-decoration: none;
+}
+
+#apply-now {
+    color: rgb(45,45,100);
+}
+
+
+/* JOBS-PAGE */
+
+#nav-search {
+    display: flex;
+    background-color: white;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;
+    border-radius: 20px;
+    align-self: center;
+    justify-content: center;
+}
+
+#nav-search input {
+    background-color: rgb(0,0,0,0);
+    color: rgb(45,45,100);
+    height: 25px;
+    border-color: rgb(0, 0, 0, 0);
+    width: 300px;
+}
+
+#nav-search button {
+    border-left: 1px solid black;
+    background-color: rgb(0,0,0,0);
+    align-items: center;
+    border-color: rgb(0,0,0,0);
+    transition: 0.3s;
+}
+
+#nav-search button:hover {
+    background-color: rgb(110, 110, 150, 0.75);
+}
+
+#nav-search button img {
+    
+    height: 25px;
+}
+
+
+.job-container {
+    margin: 120px 60px;
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    justify-content: center;
+    gap: 20px;
+}
+
+.job-cards {
+    display: grid;
+    grid-column: 1;
+    gap: 20px;
+    
+}
+
+.job-card {
+    display: grid;
+    align-items: center;
+    background-color: rgba(110, 110, 150, 0.25);
+    border-radius: 10px;
+    justify-content: center;
+    grid-template-columns: 10% 70% 10%;
+    grid-template-rows: repeat(2,auto);
+    height: 150px;
+    transition: 0.3s;
+}
+
+.job-card:hover {
+    background-color: rgba(110, 110, 150, 0.75);
+}
+
+#no-job {
+    font-family: 'Lato';
+    justify-self: center;
+    font-size: 3em;
+}
+
+#company-logo {
+    grid-column: 1 / span 2;
+    grid-row: 1/ span 2;
+    width: 100px;
+    padding: 10px;
+}
+
+#job-name {
+    font-family: 'Lato';
+    margin: 0;
+    grid-column: 2;
+    grid-row: 1;
+    padding-left: 20px;
+    align-self: end;
+}
+
+#company-name {
+    font-family: 'Lato';
+    margin: 0;
+    grid-column: 2;
+    grid-row: 2;
+    padding-left: 20px;
+    align-self: start;
+}
+
+#job-details {
+    text-decoration: none;
+    color: rgb(45, 45, 100);
+    font-family: 'Lato';
+    font-size: 1em;
+    grid-column: 3;
+    grid-row: 1 / span 2;
+    height: 50px;
+    background-color: whitesmoke;
+    border-radius: 10px;
+    border-color: rgb(0, 0, 0, 0.25);
+    transition: 0.3s;
+}
+
+
+.job-view {
+    grid-column: 2;
+    grid-row: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 1em;
+    background-color: rgba(110, 110, 150, 0.25);
+    border-radius: 10px;
+    height: fit-content;
+}
+
+#job-salary {
+    font-family: 'Lato';
+    font-size: 1em;
+    padding-left: 20px;
+}
+
+.title {
+    font-family: 'Lato';
+    font-size: 1em;
+    padding-left: 20px;
+}
+
+#about-job {
+    font-family: 'Lato';
+    font-size: 1em;
+    padding-left: 20px;
+}
+
+#company-description {
+    font-family: 'Lato';
+    font-size: 1em;
+    padding-left: 20px;
+}
+
+#apply-bttn {
+    background-color: whitesmoke;
+    align-items: center;
+    border-color: rgb(0,0,0,0);
+    transition: 0.3s;
+}
+
+#apply-bttn:hover {
+    background-color: white;
+}
+
+footer {
+    justify-self: center;
+    align-content: end;
+    width: 100%;
+    background-color: white;
+    font-family: 'Lato';
+}
